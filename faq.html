@@ -91,6 +91,11 @@
           </details>
 
           <details>
+            <summary>Does MTP (file transfer) work over USB/IP?</summary>
+            <div class="answer"><strong>MTP is the one exception.</strong> The phone can attach, but Windows file browsing over MTP often fails or hangs: MTP is a long chain of request/response transactions and event notifications, and the extra network latency makes phones time out mid-session. This is not a driver or install problem on your PC. <strong>Use ADB for file transfer instead.</strong> After the phone is attached, run <code>adb pull /sdcard/DCIM D:\photos</code> on the technician PC. ADB is a simple request/response protocol, tunnels reliably, and covers photos, files, and app data. Mass storage, ADB, and fastboot all work normally.</div>
+          </details>
+
+          <details>
             <summary>Do cameras, microphones, or audio devices work?</summary>
             <div class="answer">No support promise. Cameras, microphones, speakers, and similar streaming devices are outside current scope. They may not work reliably.</div>
           </details>
