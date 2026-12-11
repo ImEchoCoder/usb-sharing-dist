@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Download USBFlow 0.1.6-beta</title>
-  <meta name="description" content="Download USBFlow 0.1.6-beta for Windows. Check the download, expect a SmartScreen warning for the unsigned beta, and install on two Windows PCs.">
+  <title>Download USBFlow 0.1.7-beta</title>
+  <meta name="description" content="Download USBFlow 0.1.7-beta for Windows. Check the download, expect a SmartScreen warning for the unsigned beta, and install on two Windows PCs.">
   <meta name="theme-color" content="#060a11">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/styles.css">
@@ -42,7 +42,7 @@
   <main id="main">
     <section class="page-hero">
       <div class="container">
-        <p class="eyebrow">Download &middot; v0.1.6-beta</p>
+        <p class="eyebrow">Download &middot; v0.1.7-beta</p>
         <h1>Get USBFlow for Windows.</h1>
         <p class="lead">One installer for both roles. Free to install and free to share. Technicians activate a yearly license after installation.</p>
       </div>
@@ -54,7 +54,7 @@
           <div class="release-head">
             <div>
               <span class="badge badge-amber">Pre-release</span>
-              <h2 style="margin-top:12px">USBFlow 0.1.6-beta</h2>
+              <h2 style="margin-top:12px">USBFlow 0.1.7-beta</h2>
               <p class="meta">Windows 10 / 11 &middot; installer &middot; about 11 MB</p>
             </div>
           </div>
@@ -63,20 +63,15 @@
             <div class="asset-row">
               <span class="asset-name">Windows installer</span>
               <span class="asset-size">11.0 MB</span>
-              <a href="https://github.com/ImEchoCoder/usb-sharing-dist/releases/download/v0.1.6-beta/USBFlow-0.1.6-beta-setup.exe" rel="noopener">Download</a>
-            </div>
-            <div class="asset-row">
-              <span class="asset-name">Checksum file</span>
-              <span class="asset-size">small</span>
-              <a href="https://github.com/ImEchoCoder/usb-sharing-dist/releases/download/v0.1.6-beta/SHA256SUMS.txt" rel="noopener">Download</a>
+              <a href="https://github.com/ImEchoCoder/usb-sharing-dist/releases/download/v0.1.7-beta/USBFlow-0.1.7-beta-9fd5e1d-setup.exe" rel="noopener">Download</a>
             </div>
           </div>
 
           <div class="hero-actions" style="margin-top:0">
-            <a class="btn btn-primary btn-lg" href="https://github.com/ImEchoCoder/usb-sharing-dist/releases/download/v0.1.6-beta/USBFlow-0.1.6-beta-setup.exe" rel="noopener">Download installer</a>
+            <a class="btn btn-primary btn-lg" href="https://github.com/ImEchoCoder/usb-sharing-dist/releases/download/v0.1.7-beta/USBFlow-0.1.7-beta-9fd5e1d-setup.exe" rel="noopener">Download installer</a>
             <a class="btn btn-secondary" href="#check">How to check it</a>
           </div>
-          <p class="small muted" style="margin-top:14px">This page points at the v0.1.6-beta release so the download and checksum stay consistent. If a newer beta is available, use the newer release instead.</p>
+          <p class="small muted" style="margin-top:14px">This page points at the v0.1.7-beta release so the download and checksum stay consistent. If a newer beta is available, use the newer release instead.</p>
         </article>
 
         <aside>
@@ -84,7 +79,6 @@
             <h3>Before you install</h3>
             <ul class="list-check">
               <li>Windows 10 or Windows 11, 64-bit</li>
-              <li>Administrator rights on the PC</li>
               <li>An internet connection on both sides</li>
               <li>Two Windows PCs for a real session</li>
               <li>A phone or device that already works on Windows</li>
@@ -114,16 +108,16 @@
             <h3>1. Open PowerShell in the download folder</h3>
             <div class="code-block">
               <button class="copy-btn" type="button" data-copy="#cmd-hash">Copy</button>
-              <pre id="cmd-hash">Get-FileHash .\USBFlow-0.1.6-beta-setup.exe -Algorithm SHA256</pre>
+              <pre id="cmd-hash">Get-FileHash .\USBFlow-0.1.7-beta-setup.exe -Algorithm SHA256</pre>
             </div>
 
             <h3 style="margin-top:24px">2. Compare the result</h3>
             <p class="small muted" style="margin-bottom:8px">Expected SHA-256 for this beta installer:</p>
             <div class="code-block">
               <button class="copy-btn" type="button" data-copy="#expected-hash">Copy</button>
-              <pre id="expected-hash" class="hash">e0a97c464f0c5facbd42b6cbc55855b0a2d2f481508075cee730f82d176f413e</pre>
+              <pre id="expected-hash" class="hash">d5b3246fedf92cd3197a9ec7d1dafa7dde5ba883e508863c08c07478bb9ab435</pre>
             </div>
-            <p class="table-note">Also download the checksum file from the same release. If the values do not match, do not run the installer.</p>
+            <p class="table-note">The same value is published in the v0.1.7-beta release notes. If your hash differs, do not run the installer.</p>
           </div>
 
           <div>
@@ -159,7 +153,7 @@
 
         <ol class="step-list">
           <li class="step-item">
-            <h3>Run the installer as administrator</h3>
+            <h3>Run the installer</h3>
             <p>Windows may ask for permission. A restart can be required; if so, finish the restart before opening the app.</p>
           </li>
           <li class="step-item">
