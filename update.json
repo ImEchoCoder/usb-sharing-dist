@@ -1,7 +1,7 @@
 {
-  "asset": "USBFlow-0.1.7-beta-9fd5e1d-setup.exe",
+  "asset": "USBFlow-0.1.8-beta-df4bde1-setup.exe",
   "key_id": "update-1",
-  "sha256": "d5b3246fedf92cd3197a9ec7d1dafa7dde5ba883e508863c08c07478bb9ab435",
-  "size": 11699412,
-  "version": "0.1.7-beta"
+  "sha256": "d521e539072441273b8e1182af6f6351f0d6a042fb5d0bf9c5c4ae39bd253ee0",
+  "size": 11703553,
+  "version": "0.1.8-beta"
 }
